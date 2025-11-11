@@ -1,0 +1,713 @@
+/*Importo las fuentes*/
+@font-face {
+    font-family: 'lora personalizada';
+    src: url('../fuentes/Lora/Lora-VariableFont_wght.ttf') format('truetype'); 
+    font-weight: normal; 
+    font-style: normal;
+}
+@font-face {
+    font-family: 'playfair display personalizada';
+    src: url('../fuentes/Playfair_Display/PlayfairDisplay-VariableFont_wght.ttf') format('truetype'); 
+    font-weight: normal; 
+    font-style: normal;
+}
+
+
+/* ---- Reseteo Básico de CSS ---- */
+* {
+    box-sizing: border-box; 
+}
+
+html, body {
+  margin: 0;   /* Elimina el margen por defecto */
+  padding: 0;  /* Elimina el padding por defecto */
+  width: 100%; /* Asegura que el cuerpo ocupe todo el ancho */
+}
+
+/*fondo de color pagina y estilos*/
+body {
+
+    font-family: Arial, sans-serif; 
+    /* color de fondo */
+    background-color: #E9DC9C; 
+    margin: 0; 
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+}
+
+
+/* --------------------Estilos de barra de navegacion-------------- */
+.barra_navegacion{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #e9dc9c; /*Color barra navegacion*/
+    padding: 8px 20px; /*tamaño barra navegación*/
+    width: 100%; /*ancho de la pantalla*/
+}
+
+/*Estilo imagen de logo*/
+.logo img{
+    width: 140px;
+    height: 140px;
+    margin-top: -25px;      /* <-- Lo "saca" 25px por arriba */
+    margin-bottom: -25px; /* <-- Lo "saca" 25px por abajo */
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    margin-right: 60px; /*margen derecho*/
+}
+.menu li{
+    display: inline; /*elementos en horizontal*/
+}
+
+/*estilo elementos del menu*/
+.menu .elemento {
+    text-decoration: none;
+    color: #4a2c2a; 
+    font-size: 18px;
+    padding: 10px 15px;
+    font-family: 'lora personalizada', serif; /*fuente personalizada texto*/
+}
+
+
+/*efecto hover al pasar el raton*/
+.menu .elemento:hover {
+    background-color: #ffdab9; /*naranja al pasar el raton*/
+    border-radius: 5px; /*redondear los bordes*/
+}
+
+/*---------------------FIN ESTILOS MENU NAVEGACION-------------*/
+
+/* ------------------- ESTILO CABECERA DE PÁGINA------------ */
+/* clasee de a .imagen-principal, .imagen-principal-productos y .imagen-principal-pan-bolleria */
+.cabecera-pagina {
+    width: 100%; 
+}
+
+.cabecera-pagina img {
+  width: 100%;        /* La imagen se ajusta a su contenedor */
+  height: auto;       /* Mantiene la proporción */
+  display: block;     /* Evita espacios blancos la imagen */
+  border-radius: 0px; /* <-- Borde redondeado */
+}
+/* ------------------- FIN ESTILO CABECERA ------------------------------ */
+
+
+/* -------------------- Estilos de Características (Página Inicio) --------------------*/
+
+.caracteristicas-container {
+    display: flex; /* Pone los 3 items en línea */
+    justify-content: center; /* ¡Los centra horizontalmente en la página! */
+    align-items: flex-start; /* Alinea los items por arriba */
+    gap: 60px; /* Espacio horizontal entre cada item  */
+    padding: 50px 20px; /* Relleno para que no se pegue al nav o al footer */
+    width: 100%;
+    flex-wrap: wrap; }
+
+/* Estilos para cada uno de los 3 items image y texto */
+.caracteristica-item {
+    display: flex;
+    flex-direction: column; /* Pone la imagen encima del texto */
+    align-items: center; /* Centra la imagen y el texto */
+    max-width: 180px; /* Un ancho máximo para cada item */
+}
+
+/* Estilos para las imágenes de las características */
+.caracteristica-item img {
+    width: 100px; 
+    height: 100px;
+    margin-bottom: 10px; /* Espacio entre la imagen y el texto */
+    object-fit: contain; /* Para que la imagen no se estire */
+}
+
+/* Estilos para el texto de las características */
+.caracteristica-item p {
+    font-family: 'lora personalizada', serif; /* fuente texto  */
+    color: #4a2c2a; 
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+/* ---------------------ESTILOSFOOTER---------------------------- */
+footer {
+    background-color: #e9dc9c; 
+    display: flex;
+    flex-direction: row;
+    /*Separa los iconos (izquierda) y el menu (derecha) */
+    justify-content: space-between;
+    align-items: center;
+    /* pone el  footer  al fondo de la página */
+    margin-top: auto; 
+    /* padding para que no se pegue a los bordes */
+    padding: 20px 40px; 
+    width: 100%;
+}
+
+/* Contenedor de los iconos */
+.iconos-redes {
+    display: flex; /* Pone los iconos en horizontal */
+    gap: 20px;     /* Espacio entre iconos */
+    
+}
+
+/* Estilos de los iconos SVG */
+.icono-svg {
+    width: 24px;  
+    height: 24px; 
+    display: block;
+    filter: invert(16%) sepia(16%) saturate(1637%) hue-rotate(317deg) brightness(91%) contrast(89%); /*cambiar color al icono*/
+}
+
+
+/* Menú del footer */
+.menu-footer {
+    list-style: none;
+    display: flex;
+    flex-direction: column; 
+    gap: 5px;               /* Espacio vertical entre enlaces */
+    margin: 0;
+    padding: 0;
+    margin-right: 40px;
+}
+
+/* Estilos de los enlaces del menú-footer */
+.menu-footer .elemento {
+    text-decoration: none;
+    color: #4a2c2a; 
+    font-size: 16px;
+    font-family: 'lora personalizada', serif; /*fuente personalizada de texto  */
+    padding: 5px 0; 
+}
+
+.menu-footer .elemento:hover {
+    text-decoration: underline;
+}
+
+/*---------------------FIN ESTILOS DEL FOOTER-------------*/
+
+
+
+/*--------------------------------------PAGINA DE CONTACTO------------------*/
+
+/* -------------------- Estilos de la Tarjeta de Ubicación --------------------*/
+
+/* Contenedor para centrar la tarjeta*/
+.seccion-ubicacion {
+    padding: 50px 20px; /* Espacio arriba y abajo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+/* La tarjeta blanca principal la del mapa  */
+.tarjeta-mapa {
+    display: flex;
+    background-color: #ffffff; /* Fondo blanco */
+    border-radius: 15px; /* Esquinas redondeadas */
+    
+    /* Sombra suave*/
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); 
+    
+    max-width: 800px; /* Ancho máximo de la tarjeta */
+    width: 100%;
+    
+    /* imagen con  esquinas redondeadas */
+    overflow: hidden; 
+}
+
+/* Contenedor de la imagen (lado izquierdo) */
+.mapa-imagen {
+    flex: 1; /* Ocupa la mitad del espacio */
+    /*imagen más pequeña */
+    flex-basis: 40%; 
+}
+
+.mapa-imagen img {
+    width: 100%;
+    height: 100%;
+    
+    /* imagen para que llene el espacio sin deformarse */
+    object-fit: cover; 
+    
+    display: block; /* Quita espacios extra */
+}
+
+/* Contenedor del texto (lado derecho) */
+.mapa-texto {
+    flex: 1; /* Ocupa la otra mitad del espacio */
+    padding: 30px; /* Relleno para que el texto no se pegue */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centra el texto verticalmente */
+}
+
+.mapa-texto h4 {
+    font-family: 'playfair display personalizada', serif; /* fuente de títulos */
+    color: #4a2c2a;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.mapa-texto p {
+    font-family: 'lora personalizada', serif; /* fuente de párrafos */
+    color: #4a2c2a;
+    font-size: 18px;
+    line-height: 1.5; /* Espacio entre líneas */
+    margin-bottom: 25px;
+}
+
+/* Estilos para el botón opcional */
+.boton-mapa {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #4a2c2a; 
+    color: #ffffff;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-family: 'lora personalizada', serif;
+    text-align: center;
+    max-width: 200px; /* Ancho máximo del botón */
+}
+
+.boton-mapa:hover {
+    background-color: #6d4a47; }
+
+/* ----------------ESTILO FORMULARIO------------------ */
+/* fondo igual al body y borde marrón */ 
+.formulario-cuadro {
+    background-color: #E9DC9C; 
+    padding: 30px; 
+    width: 90%;
+    max-width: 450px; 
+    border-radius: 8px; 
+    
+    /* Borde con  marrón oscuro */
+    border: 2px solid #4A2C2A; 
+    
+    margin: 40px auto; /* Lo centra horizontalmente y le da espacio vertical */
+    box-sizing: border-box; 
+}
+
+/* Título: "Contáctanos-Encargos y Preguntas" */
+.formulario-cuadro h2 {
+text-align: center;
+color: #4A2C2A; 
+font-family: 'playfair display personalizada', serif; 
+font-size: 1.8em; 
+font-weight: bold; 
+margin-top: 0;
+margin-bottom: 25px;
+}
+
+
+/* Etiquetas de texto */
+label {
+    display: block;
+    margin-top: 15px; 
+    /* Color del texto de las etiquetas */
+    color: #4A2C2A; 
+    font-family: Arial, sans-serif; 
+    font-size: 0.9em; 
+    font-weight: bold; 
+    margin-bottom: 5px; 
+}
+
+/* Campos para escribir (Inputs y Textarea) */
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%; 
+    padding: 10px; 
+    /* Borde de los campos */
+    border: 1px solid #ccc; 
+    border-radius: 5px; 
+    background-color: #ffffff; /* Fondo blanco */
+    box-sizing: border-box; 
+    font-family: Arial, sans-serif; 
+    font-size: 1em; 
+    color: #333; /* Color oscuro para texto */
+}
+
+textarea {
+    min-height: 150px; 
+    resize: vertical; 
+}
+
+/* Botón: "Enviar" */
+button[type="submit"] {
+    margin-top: 25px; 
+    width: 100%;
+    padding: 12px;
+    /* Fondo del botón*/
+    background-color: #FFDAB9; 
+    border: none; 
+    /* Color del texto del botón */
+    color: #4A2C2A; 
+    font-size: 1.1em; 
+    font-weight: bold; 
+    font-family: Arial, sans-serif; 
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease; /* Transición suave */
+    /* Sombra ligera para el botón para darle un poco de relieve */
+    box-shadow: 0 2px 5px rgba(74, 44, 42, 0.1); /* Sombra  */
+}
+
+/* Efecto al pasar el ratón por encima del botón */
+button[type="submit"]:hover {
+    background-color: #f7c39b; 
+    box-shadow: 0 3px 8px rgba(74, 44, 42, 0.2); 
+}
+/* fin formulario */
+/* ------------------------------------fin pagina de contacto----------------------------- */
+
+/* --------------------------------PAGINA SOBRE NOSOTROS---------------------------------  */
+
+/* --- Estilos para la Tarjeta Grande "Sobre Nosotros" --- */
+
+.sobre-nosotros {
+    padding: 60px 20px; 
+    background-color: #E9DC9C; /* Color de fondo */
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box; 
+}
+
+/* contiene umagen y texto  */
+.contenido-sobre-nosotros {
+    display: flex; 
+    flex-direction: row; 
+    align-items: center; 
+    max-width: 1000px; 
+    width: 100%;
+    background-color: #ffffff; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); 
+    overflow: hidden; 
+}
+
+/* conteneedor que guarda la foto  */
+.imagen-sobre-nosotros {
+    flex: 1; 
+    min-width: 40%; 
+    max-width: 50%; 
+    height: auto;
+}
+
+.imagen-sobre-nosotros img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block; 
+    
+    border-radius: 15px; /* Borde redondeado para todas */
+}
+
+/* contenedir con texto  */
+.texto-sobre-nosotros {
+    flex: 1; 
+    padding: 30px; 
+    color: #4A2C2A; 
+}
+
+.texto-sobre-nosotros h2 {
+    font-family: 'Playfair display personalizada', 'Times New Roman', serif; 
+    font-size: 2.2em; 
+    color: #4A2C2A; 
+    margin-top: 0;
+    margin-bottom: 20px;
+    
+}
+
+.texto-sobre-nosotros p {
+    font-family: 'lora personalizada', sans-serif; 
+    font-size: 1.1em;
+    line-height: 1.6; 
+    margin-bottom: 15px;
+}
+
+/* --- Estilos para la Fila Doble (Historia y Filosofía) --- */
+
+/* El contenedor para la fila */
+.fila-doble {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Centra las tarjetas */
+    gap: 30px; /* Espacio entre las dos tarjetas */
+    
+    padding: 60px 20px; 
+    background-color: #E9DC9C; 
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* La tarjeta blanca imagen y texto */
+.info-tarjeta-contenido {
+    display: flex; 
+    flex-direction: row; 
+    align-items:stretch; 
+    
+    /* Ancho para que quepan dos */
+    flex-basis: 480px; /* Ancho base de cada tarjeta */
+    flex-grow: 1; /* Permite que crezca el ancho  */
+    max-width: 600px; 
+    background-color: #ffffff; 
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden; 
+}
+
+/* Contenedor de la imagen (Izquierda) */
+.info-tarjeta-imagen {
+    flex-basis: 45%;
+
+}
+
+.info-tarjeta-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+    border-radius: 15px; /* Borde redondeado para todas */
+}
+
+/* Contenedor del texto (Derecha) */
+.info-tarjeta-texto {
+    flex-basis: 55%; 
+    padding: 30px; 
+    box-sizing: border-box; 
+    color: #4A2C2A; 
+}
+
+.info-tarjeta-texto h2 {
+    font-family: 'Playfair display personalizada', 'Times New Roman', serif; 
+    font-size: 1.8em; /* Título más pequeño */
+    color: #4A2C2A; 
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.info-tarjeta-texto p {
+    font-family: 'lora personalizada', sans-serif; 
+    font-size: 1em;
+    line-height: 1.6; 
+}
+/* -------------------FINNNN PAGINA SOBRE NOSOTROS------------------------------------ */
+
+/* --------------PAGINA DE PRODUCTOS (Categorías)------------------------------------- */
+
+/*----------- ESTILOS DE TARJETAS DE CATEGORIAS DE PRODUCTOS ------------------ */
+
+/* Contenedor principal que centra las tarjetas */
+.contenedor-categorias {
+    width: 90%; /* Ocupa el 90% del ancho */
+    max-width: 900px; /* máximo 900px */
+    margin: 50px auto; /* Centra el bloque en la página */
+    display: flex;
+    flex-direction: column;
+    gap: 30px; /* Espacio vertical de 30px entre cada tarjeta */
+}
+
+/* Estilo para cada tarjeta individual */
+.categoria-tarjeta {
+    display: flex; /* <-- Pone la imagen y el texto uno al lado del otro */
+    background-color: #ffffff; 
+    border-radius: 8px; /* Esquinas redondeadas */
+    overflow: hidden; /* Para que la imagen no se salga */
+    
+    /* Sombra  marrón*/
+    box-shadow: 0 4px 12px rgba(74, 44, 42, 0.12); 
+    border: 1px solid #E9DC9C; 
+    transition: box-shadow 0.3s ease, transform 0.3s ease; 
+}
+
+/* Efecto al pasar el ratón */
+.categoria-tarjeta:hover {
+    box-shadow: 0 6px 16px rgba(74, 44, 42, 0.18); /* Sombra más grande */
+    transform: translateY(-5px); /* Se eleva un poquito */
+}
+
+/* Contenedor de la imagen (lado izquierdo) */
+.categoria-imagen {
+    flex-basis: 35%; /* La imagen ocupa el 35% de la tarjeta */
+    min-width: 180px; /* Ancho mínimo para que no se encoja  */
+    background-color: #f4f4f4; 
+}
+
+.categoria-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Rellena el espacio sin deformarse  */
+    display: block;
+    border-radius: 15px; /* Borde redondeado para todas */
+}
+
+/* Contenedor del texto (lado derecho) */
+.categoria-texto {
+    flex-basis: 65%; /* El texto ocupa el 65% */
+    padding: 25px 30px; /* Relleno interno */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Título de la categoría */
+.categoria-texto h3 {
+    font-family: 'playfair display personalizada', serif;
+    color: #4A2C2A;
+    font-size: 1.8em; /* Tamaño del título */
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* Descripción de la categoría */
+.categoria-texto p {
+    font-family: 'lora personalizada', serif;
+    color: #4A2C2A;
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin: 0;
+    flex-grow: 1; /* Empuja el botón hacia abajo */
+}
+
+/* ESTILO PARA EL BOTÓN DE CATEGORÍA*/
+.boton-categoria {
+    display: inline-block; 
+    text-decoration: none;
+    background-color: #FFDAB9; /* Color melocotón */
+    color: #4A2C2A; /* Texto marrón oscuro */
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-family: 'lora personalizada', serif;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 20px; /* Espacio entre la descripción y el botón */
+    max-width: 200px; /* Ancho máximo del botón */
+    transition: background-color 0.3s ease;
+}
+
+.boton-categoria:hover {
+    background-color: #f7c39b; 
+}
+
+
+/* --- ESTILOS TARJETAS DE PRODUCTO (Pan, Bollería, Pastelería, etc.) --- */
+/* --- Título para la sección (Panes, Bollería, etc.) --- */
+
+.titulo-seccion {
+    text-align: center; /* Centra el título */
+    font-family: 'playfair display personalizada', serif; /* fuente de títulos */
+    color: #4A2C2A; /*  marrón oscuro */
+    font-size: 2.5em; 
+    margin-top: 50px; /* Espacio antes del título */
+    margin-bottom: 30px; /* Espacio entre el título y las tarjetas */
+}
+
+
+/* Contenedor para las tarjetas de producto */
+.listado-productos {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 25px; /* Espacio entre tarjetas */
+    padding: 50px 20px; /* Espacio superior/inferior y lateral */
+    width: 100%;
+    max-width: 1400px; /* para que quepan 2 */
+    margin: 0 auto; /* Centra el contenedor */
+}
+
+/* Estilo individual de cada tarjeta de producto */
+
+.tarjeta-producto {
+    display: flex;
+    width: 100%;
+    max-width: 650px; 
+    background-color: #ffffff;
+    border-radius: 8px; /* Bordes redondeados */
+    overflow: hidden; /* Para que la imagen no se salga */
+    /* Sombra */
+    box-shadow: 0 4px 12px rgba(74, 44, 42, 0.12);
+    transition: box-shadow 0.3s ease;
+}
+
+.tarjeta-producto:hover {
+    box-shadow: 0 6px 16px rgba(74, 44, 42, 0.18); /* Sombra al pasar el ratón */
+}
+
+/* Lado de la Imagen */
+.tarjeta-producto-imagen {
+    flex-basis: 50%; 
+    min-width: 140px;
+    background-color: #f5f5f5; /* Fondo gris claro */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-right: 1px solid #e0e0e0; /* Borde separador  */
+    box-sizing: border-box;
+}
+
+.tarjeta-producto-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Rellena el espacio perfectamente */
+    display: block;
+    border-radius: 15px; /* Borde redondeado para todas */
+}
+
+
+
+/* Lado del Contenido (Texto) */
+.tarjeta-producto-contenido {
+    flex-basis: 50%; 
+    padding: 20px 25px; /* Relleno interno */
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.tarjeta-producto .seccion {
+    margin-bottom: 20px;
+}
+
+.tarjeta-producto .seccion:last-child {
+    margin-bottom: 0;
+    margin-top: auto; /* <-- esto pone los ingredients al fondo de la tarjeta  */
+}
+
+
+
+/* Estilos del Texto*/
+.tarjeta-producto .etiqueta {
+    font-family: 'playfair display personalizada', serif; /*  fuente de títulos */
+    color: #4A2C2A; /* color de texto principal */
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.tarjeta-producto .etiqueta-sub {
+    font-family: 'lora personalizada', serif; /* fuente de párrafos */
+    color: #6d4a47; 
+    font-size: 0.8rem;
+    margin: 0 0 8px 0;
+    font-style: italic;
+}
+
+.tarjeta-producto .descripcion {
+    font-family: 'lora personalizada', serif; /*  fuente de párrafos */
+    color: #4A2C2A;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.tarjeta-producto .descripcion strong {
+    color: #000; /* Resalta el nombre del pan */
+}
